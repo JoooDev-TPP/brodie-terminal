@@ -1,7 +1,7 @@
 {
- "block": 133965509,
- "generated": "2026-12-09T14:41:57Z",
- "transfers": 42235,
+ "block": 134476619,
+ "generated": "2026-12-10T05:32:56Z",
+ "transfers": 42241,
  "minted": 829451376.2926846,
  "burned": 7420678.0275392765,
  "supply_from_logs": 822030698.2651453,
@@ -2299,8 +2299,8 @@
    3.3517635515315973
   ]
  ],
- "holders": 569,
- "pool_balance": 481565791.60738635,
+ "holders": 570,
+ "pool_balance": 479279000.1618097,
  "never_sold": [
   [
    "0x8769cf96d4c3a533d5e7815dd00bfba2f10d4377",
@@ -2369,14 +2369,14 @@
    false
   ],
   [
-   "0x9240a5515fbdb2f80d419df174e06ffac1058b0c",
-   716958.1287702933,
-   70531.1446961133,
-   false
+   "0xd62410c7d6555f6963ef2f90309a0a7bb605e4b2",
+   802720.8942568181,
+   802720.8942568181,
+   true
   ]
  ],
- "never_sold_total": 74653937.31585869,
- "never_sold_count": 81,
+ "never_sold_total": 75456658.2101155,
+ "never_sold_count": 82,
  "mint_count": 5116,
  "mint_first": {
   "blk": 49296036,
