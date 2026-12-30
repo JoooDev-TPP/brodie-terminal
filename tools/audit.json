@@ -1,10 +1,10 @@
 {
- "block": 149415065,
- "generated": "2026-12-29T23:54:47Z",
- "transfers": 42487,
+ "block": 149446493,
+ "generated": "2026-12-30T01:00:12Z",
+ "transfers": 42493,
  "minted": 829451376.2926846,
- "burned": 8210957.3269069465,
- "supply_from_logs": 821240418.9657775,
+ "burned": 8240366.2565174075,
+ "supply_from_logs": 821211010.0361671,
  "mint_recipients": [
   [
    "0x9310bc8bf95fa35608a9f08f76b55b4fdddc1ef0",
@@ -2299,8 +2299,8 @@
    3.3517635515315973
   ]
  ],
- "holders": 567,
- "pool_balance": 481934499.68411934,
+ "holders": 566,
+ "pool_balance": 482060898.24614644,
  "never_sold": [
   [
    "0x8769cf96d4c3a533d5e7815dd00bfba2f10d4377",
